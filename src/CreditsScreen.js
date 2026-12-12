@@ -1,6 +1,5 @@
 import React, { useEffect, useRef } from 'react';
 import { View, Text, StyleSheet, Animated, Image } from 'react-native';
-import Icon from 'react-native-vector-icons/Ionicons'; // Using Ionicons for the back arrow
 import { useNavigation } from '@react-navigation/native'; // Import the navigation hook
 
 const CreditsScreen = () => {

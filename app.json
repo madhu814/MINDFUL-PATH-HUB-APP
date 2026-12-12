@@ -1,4 +1,29 @@
 {
-  "name": "mindful",
-  "displayName": "mindful"
+  "expo": {
+    "name": "Mindful Path Hub",
+    "slug": "mindful-path-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Mindful_Bckgrd_Img.jpg",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/Mindful_Bckgrd_Img.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mindful"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/Mindful_Bckgrd_Img.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.mindful"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
 }

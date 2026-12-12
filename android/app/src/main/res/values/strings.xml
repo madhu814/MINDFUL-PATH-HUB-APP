@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">mindful</string>
-    
+    <string name="appCenterAnalytics_whenToEnableAnalytics">ALWAYS_SEND</string>
+    <string name="appCenterCrashes_whenToSendCrashes">ALWAYS_SEND</string>
 </resources>
